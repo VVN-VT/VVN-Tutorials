@@ -21,12 +21,12 @@ The tutorial reads as one walkthrough. It builds a single Virginia land-cover ma
 | 3 | What makes a good map? | Why raw pixel values need a designed map; the five steps | "Workflow at a glance" |
 | 4 | 1. Prepare satellite data in Python | Start from a question; choose the area, dataset and year; mask missing pixels | |
 | 5 | 2. Turn pixel values into meaningful map colors | Match the color scheme to the data type; group the 16 NLCD classes into seven; define the palette; display the map on a light basemap | Sequential, diverging and categorical cards; NLCD class table; code-to-category pixel grids; the plain map |
-| 6 | 3. Make your map easy to read and interpret | Add a title, legend and source, and keep colors consistent and accessible | Before-and-after of the same map |
+| 6 | 3. Make your map easy to read and interpret | Add a title, legend and source, and keep colors consistent and accessible | The Virginia map with its title, legend and source |
 | 7 | 4. Visualize change over time | Compare two dates, a trend or cumulative change; map cumulative development since 1985 | Three change types; interactive change map |
 | 8 | 5. Add interactive controls | Add a year slider and a land-cover dropdown | Interactive map |
 | 9 | Closing | Recap, links to the VVN Land Cover Insight and Dashboard, a link to the data-access tutorial, and further reading | |
 
-Under the finished maps (sections 3 to 5) a note invites readers to explore more maps like these in the VVN Land Cover Insight or the VVN Land Cover Dashboard.
+Every map example carries the line "Source: USGS Annual NLCD. Original resolution: 30 m." and uses the same box (title, short description, map, legend). Under the finished maps (sections 3 to 5) a note invites readers to explore more maps like these in the VVN Land Cover Insight or the VVN Land Cover Dashboard.
 
 ## 4. Video
 
