@@ -1,7 +1,7 @@
 # Plan: From Satellite Images to Interactive Maps with Python
 
 A VVN satellite-data tutorial. Written and produced with an AI assistant;
-this file is the plan it worked from, and the page links to it from its Author's note (published in the VVN-Tutorials repository).
+this file is the plan it worked from, and the page links to it from its Note to Our Readers (published in the VVN-Tutorials repository).
 
 ## Goal
 
@@ -16,7 +16,7 @@ copy, and a closing list of links. Descriptive and plain; say what a step is for
 
 ## Page order
 
-1. Header: title, subtitle, byline, **Author's note** (AI-assistance disclosure, links to this plan).
+1. Header: title, subtitle, byline, **Note to Our Readers** (AI-assistance disclosure, links to this plan).
 2. **The video, before any other post content.**
 3. Body: What makes a good map? · 1. Prepare satellite data in Python · 2. Choose what to show and how to color it · 3. Give the map a clear title and legend · 4. Map change over time · 5. Make the map interactive.
 4. Closing note with "what comes next" and reference links.
@@ -47,7 +47,7 @@ python scripts/build_tutorial_html.py         # page   -> make_interactive_maps.
 
 - Video plays in Chrome with sound; the new walkthrough lines land between "Let's use Virginia land
   cover" and the first step slide.
-- Page: video appears first; Author's note opens; copy buttons work; workflow buttons update their text;
+- Page: video appears first; Note to Our Readers opens; copy buttons work; workflow buttons update their text;
   the link to the data-access tutorial (`../01_access_satellite_data/`) resolves.
 - Code in the page matches the code shown in the video (see MEMORY_LOG for known differences).
 
@@ -64,3 +64,9 @@ so change them to the sibling file name. Bump `date`/`rev` so browsers drop the 
 - The video has English captions (`assets/captions/*.vtt`, on by default). They were transcribed from the
   audio and corrected by hand (geemap). The narration around 17 to 25 s about centering the map is hard to
   make out, so the caption says only "Center it on Virginia".
+- The "Author's note" is now "A Note to Our Readers", built like the insight pages' note box (what VVN is, how to report problems,
+  how AI was used) with links to this plan and to the notebook.
+- Added `make_maps.ipynb`, a template that follows the tutorial's workflow with placeholders (project ID, dataset, dates, band, study area,
+  bucket / classes and colors) and a check that lists any placeholder left unfilled. It lives in `assets/notebooks/`
+  and in this repository folder; the note links to the repository copy, which GitHub renders.
+- The VVN Land Cover Insight is no longer mentioned in the text; the closing points to the VVN Land Cover Dashboard only.

@@ -1,7 +1,7 @@
 # Plan: How to Access Satellite Data with Google Earth Engine and Python
 
 A VVN satellite-data tutorial. Written and produced with an AI assistant;
-this file is the plan it worked from, and the page links to it from its Author's note (published in the VVN-Tutorials repository).
+this file is the plan it worked from, and the page links to it from its Note to Our Readers (published in the VVN-Tutorials repository).
 
 ## Goal
 
@@ -16,7 +16,7 @@ copy, and a closing list of links. Descriptive and plain; say what a step is for
 
 ## Page order
 
-1. Header: title, subtitle, byline, **Author's note** (AI-assistance disclosure, links to this plan).
+1. Header: title, subtitle, byline, **Note to Our Readers** (AI-assistance disclosure, links to this plan).
 2. **The video, before any other post content.**
 3. Body: From satellite imagery to usable data · 1. Connect Python to Earth Engine · 2. Define your study area · 3. Find the right satellite dataset · 4. Select the locations, years and bands · 5. Save the image or data.
 4. Closing note with "what comes next" and reference links.
@@ -47,7 +47,7 @@ None. The only data the page shows is one map image (`assets/maps/cover_2025_all
 
 - Video plays in Chrome with sound; the new walkthrough lines land between "Let's use Virginia land
   cover" and the first step slide.
-- Page: video appears first; Author's note opens; copy buttons work; workflow buttons update their text;
+- Page: video appears first; Note to Our Readers opens; copy buttons work; workflow buttons update their text;
   the link to the maps tutorial (`../02_make_maps/`) resolves.
 - Code in the page matches the code shown in the video (see MEMORY_LOG for known differences).
 
@@ -69,3 +69,9 @@ so change them to the sibling file name. Bump `date`/`rev` so browsers drop the 
 - Section 3 now explains the dataset choice plainly: searching "NLCD" in the Data Catalog finds year-by-year releases
   (2001, 2004, ... 2019); the tutorial uses Annual NLCD instead, which is hosted in the Earth Engine Community
   Catalog (`projects/sat-io/open-datasets/USGS/ANNUAL_NLCD/LANDCOVER`) and found there the same way.
+- The "Author's note" is now "A Note to Our Readers", built like the insight pages' note box (what VVN is, how to report problems,
+  how AI was used) with links to this plan and to the notebook.
+- Added `access_satellite_data.ipynb`, a template that follows the tutorial's workflow with placeholders (project ID, dataset, dates, band, study area,
+  bucket / classes and colors) and a check that lists any placeholder left unfilled. It lives in `assets/notebooks/`
+  and in this repository folder; the note links to the repository copy, which GitHub renders.
+- The statewide-boundary paragraph and code (and the sentence about finding Annual NLCD in the Community Catalog) were removed from section 3; the code now stays general (`landcover_2025`, "your study area").
