@@ -22,7 +22,7 @@ Graduate students, analysts and extension staff who can run a Jupyter notebook b
 | 6 | 3. Find the right satellite dataset | Search the Earth Engine Data Catalog, read a catalog entry, load a collection by its ID |
 | 7 | 4. Select the locations, years and bands | Filter by location and date, check the result, choose a band and clip to the study area |
 | 8 | 5. Save the image or data | A GeoTIFF to Google Cloud Storage for large areas, a direct GeoTIFF download for small areas, or a CSV of sampled pixels |
-| 9 | Closing | What comes next, a link to the maps tutorial, and further reading |
+| 9 | Closing | What comes next, links to the VVN Land Cover Insight and Dashboard to see the data applied, a link to the maps tutorial, and further reading |
 
 ## 4. Video
 

@@ -12,19 +12,21 @@ Graduate students, analysts and extension staff who can run a Jupyter notebook b
 
 ## 3. Structure
 
-The tutorial teaches general principles for mapping any satellite-derived dataset, with Virginia land cover as a running example. Each of the five steps follows the same pattern: **general principle**, then **land-cover example**, then **Python implementation**, then **result**. Section 2 teaches how to create a map; section 3 teaches how to communicate information through it.
+The tutorial reads as one walkthrough. It builds a single Virginia land-cover map from start to finish and explains the general principle behind each step in passing, so readers can reuse the workflow with other satellite datasets. Section headings name the action; there are no repeated sub-headings inside a section. Figure captions describe what the image shows. Explanatory tables are kept only where they carry technical information (the NLCD class table).
 
-| Order | Section | General principle | Land-cover example |
+| Order | Section | What the reader does | Figure or demo |
 | --- | --- | --- | --- |
 | 1 | Header | Title, subtitle, byline and "A Note to Our Readers" (what VVN is, how to report problems, a link to the notebook, how AI was used, a link to this plan) | |
-| 2 | Watch the video | A short narrated walkthrough of the five steps, shown before any other content, with English captions | |
-| 3 | What makes a good map? | Why a satellite map needs more than an image; a clickable "Workflow at a glance" figure | |
-| 4 | 1. Prepare satellite data in Python | Decide the geographic area, the date or period, the variable or band, and how to handle data quality and missing observations | The 2025 Virginia land-cover image and how the four decisions apply to it |
-| 5 | 2. Turn pixel values into meaningful map colors | Understand what pixel values represent; match the color scheme (sequential, diverging, categorical) to the data type; group classes only when it helps | The NLCD class table, the pixel grids, grouping 16 classes into seven, the palette and the plain map |
-| 6 | 3. Make your map easy to read and interpret | Seven elements: title, legend, color, basemap, layout, source, accessibility | A before-and-after of the same map, and the code that adds the title, legend and source |
-| 7 | 4. Visualize change over time | Endpoint change, temporal trend and cumulative change; four requirements for a fair comparison | Cumulative development since 1985, colored by intensity |
-| 8 | 5. Add interactive controls | When to use a year slider, dropdown, layer toggle, tooltip, animation, and zoom and pan | The year slider and land-cover dropdown on the Virginia map |
-| 9 | Closing | What comes next, a link to the data-access tutorial, and further reading | |
+| 2 | Watch the video | A short narrated walkthrough of the five steps, shown before any other content, with English captions | Video |
+| 3 | What makes a good map? | Why raw pixel values need a designed map; the five steps | "Workflow at a glance" |
+| 4 | 1. Prepare satellite data in Python | Start from a question; choose the area, dataset and year; mask missing pixels | |
+| 5 | 2. Turn pixel values into meaningful map colors | Match the color scheme to the data type; group the 16 NLCD classes into seven; define the palette; display the map on a light basemap | Sequential, diverging and categorical cards; NLCD class table; code-to-category pixel grids; the plain map |
+| 6 | 3. Make your map easy to read and interpret | Add a title, legend and source, and keep colors consistent and accessible | Before-and-after of the same map |
+| 7 | 4. Visualize change over time | Compare two dates, a trend or cumulative change; map cumulative development since 1985 | Three change types; interactive change map |
+| 8 | 5. Add interactive controls | Add a year slider and a land-cover dropdown | Interactive map |
+| 9 | Closing | Recap, links to the VVN Land Cover Insight and Dashboard, a link to the data-access tutorial, and further reading | |
+
+Under the finished maps (sections 3 to 5) a note invites readers to explore more maps like these in the VVN Land Cover Insight or the VVN Land Cover Dashboard.
 
 ## 4. Video
 
@@ -55,3 +57,4 @@ Both scripts use only the Python standard library and read from `references/refe
 - The video appears first; "A Note to Our Readers" opens and its links resolve; copy buttons work; the workflow figure reaches every step; the demos (year slider, class dropdown, play) respond.
 - Links to the data-access tutorial, the geemap pages and the dashboard resolve.
 - The code in the page matches the code in the video and in the notebook.
+- The "explore more" notes and the closing paragraph link to the Insight and the Dashboard.
