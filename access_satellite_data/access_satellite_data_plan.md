@@ -66,3 +66,6 @@ so change them to the sibling file name. Bump `date`/`rev` so browsers drop the 
 - The video has English captions (`assets/captions/*.vtt`, on by default). They were transcribed from the
   audio and corrected by hand (GeoTIFF, geemap). The narration still says "Tutorial 2" at 71 s; the captions
   follow the audio, so that changes only if the video is re-recorded.
+- Section 3 now explains the dataset choice plainly: searching "NLCD" in the Data Catalog finds year-by-year releases
+  (2001, 2004, ... 2019); the tutorial uses Annual NLCD instead, which is hosted in the Earth Engine Community
+  Catalog (`projects/sat-io/open-datasets/USGS/ANNUAL_NLCD/LANDCOVER`) and found there the same way.
