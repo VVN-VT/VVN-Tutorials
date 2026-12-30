@@ -6,8 +6,8 @@ Each tutorial has its own folder:
 
 | Tutorial | Folder | Plan | Notebook |
 | --- | --- | --- | --- |
-| Part 1. How to Access Satellite Data with Google Earth Engine and Python | [`access_satellite_data/`](access_satellite_data/) | [access_satellite_data_plan.md](access_satellite_data/access_satellite_data_plan.md) | [access_satellite_data.ipynb](access_satellite_data/access_satellite_data.ipynb) |
-| Part 2. From Satellite Images to Interactive Maps with Python | [`make_maps/`](make_maps/) | [make_maps_plan.md](make_maps/make_maps_plan.md) | [make_maps.ipynb](make_maps/make_maps.ipynb) |
+| How to Access Satellite Data with Google Earth Engine and Python | [`access_satellite_data/`](access_satellite_data/) | [access_satellite_data_plan.md](access_satellite_data/access_satellite_data_plan.md) | [access_satellite_data.ipynb](access_satellite_data/access_satellite_data.ipynb) |
+| From Satellite Images to Interactive Maps with Python | [`make_maps/`](make_maps/) | [make_maps_plan.md](make_maps/make_maps_plan.md) | [make_maps.ipynb](make_maps/make_maps.ipynb) |
 
 Each notebook follows its tutorial's workflow with placeholders for your own project ID, dataset and study area. The tutorial pages link to the plan and the notebook from "A Note to Our Readers" under the byline.
 
