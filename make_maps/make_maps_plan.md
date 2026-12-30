@@ -12,16 +12,18 @@ Graduate students, analysts and extension staff who can run a Jupyter notebook b
 
 ## 3. Structure
 
+Section 2 teaches how to create a map; section 3 teaches how to communicate information through it.
+
 | Order | Section | What the reader gets |
 | --- | --- | --- |
 | 1 | Header | Title, subtitle, byline and "A Note to Our Readers" (what VVN is, how to report problems, a link to the notebook, how AI was used, a link to this plan) |
 | 2 | Watch the video | A short narrated walkthrough of the five steps, shown before any other content, with English captions |
 | 3 | What makes a good map? | The goal of a map, and a clickable "Workflow at a glance" figure that links to every step |
 | 4 | 1. Prepare satellite data in Python | Connect to Earth Engine, define the study area, and select the image for one year |
-| 5 | 2. Choose what to show and how to color it | Group classes, choose a palette, add the layer to a light basemap |
-| 6 | 3. Give the map a clear title and legend | A title, a legend that matches the colors, the source and resolution, and general rules for a clear map |
-| 7 | 4. Map change over time | Compare years on the same valid coverage and show new development by intensity |
-| 8 | 5. Make the map interactive | A time slider, a class dropdown, and a play control |
+| 5 | 2. Turn pixel values into meaningful map colors | Step A: pick a sequential, diverging or categorical scheme. Step B: group the original pixel values (a code table and the `remap` code). Step C: apply the colors, display the map and see the plain result |
+| 6 | 3. Make your map easy to read and interpret | A before-and-after of the same map, the five elements (title, legend, basemap, source and resolution, accessibility), the code that adds them, and general rules for a clear map |
+| 7 | 4. Visualize change over time | Compare years on the same valid coverage and show new development by intensity |
+| 8 | 5. Add interactive controls | A time slider, a class dropdown, and a play control |
 | 9 | Closing | What comes next, a link to the data-access tutorial, and further reading |
 
 ## 4. Video
