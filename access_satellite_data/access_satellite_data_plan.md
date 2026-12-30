@@ -1,6 +1,6 @@
 # Plan: How to Access Satellite Data with Google Earth Engine and Python
 
-Tutorial 1 of 2 in the VVN satellite-data series. Written and produced with an AI assistant;
+A VVN satellite-data tutorial. Written and produced with an AI assistant;
 this file is the plan it worked from, and the page links to it from its Author's note (published in the VVN-Tutorials repository).
 
 ## Goal
@@ -48,12 +48,21 @@ None. The only data the page shows is one map image (`assets/maps/cover_2025_all
 - Video plays in Chrome with sound; the new walkthrough lines land between "Let's use Virginia land
   cover" and the first step slide.
 - Page: video appears first; Author's note opens; copy buttons work; workflow buttons update their text;
-  links to Part 2 (`../02_make_maps/`) resolve.
+  the link to the maps tutorial (`../02_make_maps/`) resolves.
 - Code in the page matches the code shown in the video (see MEMORY_LOG for known differences).
 
 ## Site registration (when it goes on the VVN site)
 
 Add an entry to `vvn/client/src/pages/tutoring/articles.js` and copy this folder's `access_satellite_data.html`
 and `assets/` to `static/resource/tutoring/articles/` (the page refers to `assets/` by relative
-path). Part links point at `../02_make_maps/...` here; on the site both pages sit side by side,
+path). Links between the tutorials point at `../02_make_maps/...` here; on the site both pages sit side by side,
 so change them to the sibling file name. Bump `date`/`rev` so browsers drop the cached copy.
+
+## Revisions (2026-12-30)
+
+- No series numbers in the text: the pages refer to the other tutorial by what it covers, not "Part 1/Part 2".
+- The Data Catalog screenshot in "3. Find the right satellite dataset" is now the NLCD 2019 record
+  (USGS National Land Cover Database, 2019 release), with a matching caption and link.
+- The video has English captions (`assets/captions/*.vtt`, on by default). They were transcribed from the
+  audio and corrected by hand (GeoTIFF, geemap). The narration still says "Tutorial 2" at 71 s; the captions
+  follow the audio, so that changes only if the video is re-recorded.

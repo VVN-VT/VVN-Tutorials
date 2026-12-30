@@ -1,11 +1,11 @@
 # Plan: From Satellite Images to Interactive Maps with Python
 
-Tutorial 2 of 2 in the VVN satellite-data series. Written and produced with an AI assistant;
+A VVN satellite-data tutorial. Written and produced with an AI assistant;
 this file is the plan it worked from, and the page links to it from its Author's note (published in the VVN-Tutorials repository).
 
 ## Goal
 
-Take a reader who already has a satellite-derived image (Part 1) to a readable, interactive map in Python with geemap: categories, colors, legend, change over time, slider and dropdown. Same example: Virginia land cover.
+Take a reader who already has a satellite-derived image (see the data-access tutorial) to a readable, interactive map in Python with geemap: categories, colors, legend, change over time, slider and dropdown. Same example: Virginia land cover.
 
 ## Audience and tone
 
@@ -48,12 +48,19 @@ python scripts/build_tutorial_html.py         # page   -> make_interactive_maps.
 - Video plays in Chrome with sound; the new walkthrough lines land between "Let's use Virginia land
   cover" and the first step slide.
 - Page: video appears first; Author's note opens; copy buttons work; workflow buttons update their text;
-  links to Part 1 (`../01_access_satellite_data/`) resolve.
+  the link to the data-access tutorial (`../01_access_satellite_data/`) resolves.
 - Code in the page matches the code shown in the video (see MEMORY_LOG for known differences).
 
 ## Site registration (when it goes on the VVN site)
 
 Add an entry to `vvn/client/src/pages/tutoring/articles.js` and copy this folder's `make_interactive_maps.html`
 and `assets/` to `static/resource/tutoring/articles/` (the page refers to `assets/` by relative
-path). Part links point at `../01_access_satellite_data/...` here; on the site both pages sit side by side,
+path). Links between the tutorials point at `../01_access_satellite_data/...` here; on the site both pages sit side by side,
 so change them to the sibling file name. Bump `date`/`rev` so browsers drop the cached copy.
+
+## Revisions (2026-12-30)
+
+- No series numbers in the text: the pages refer to the other tutorial by what it covers, not "Part 1/Part 2".
+- The video has English captions (`assets/captions/*.vtt`, on by default). They were transcribed from the
+  audio and corrected by hand (geemap). The narration around 17 to 25 s about centering the map is hard to
+  make out, so the caption says only "Center it on Virginia".
