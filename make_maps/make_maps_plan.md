@@ -1,0 +1,59 @@
+# Plan: From Satellite Images to Interactive Maps with Python
+
+Tutorial 2 of 2 in the VVN satellite-data series. Written and produced with an AI assistant;
+this file is the plan it worked from, and the page links to it from its Author's note (published in the VVN-Tutorials repository).
+
+## Goal
+
+Take a reader who already has a satellite-derived image (Part 1) to a readable, interactive map in Python with geemap: categories, colors, legend, change over time, slider and dropdown. Same example: Virginia land cover.
+
+## Audience and tone
+
+Graduate students, analysts and extension staff who can run a Jupyter notebook but are new to
+satellite data. Follow the VVN tutoring format (see `vvn/static/resource/tutoring/articles/`): a
+short opening that says what the reader will be able to do, numbered steps, code the reader can
+copy, and a closing list of links. Descriptive and plain; say what a step is for before showing code.
+
+## Page order
+
+1. Header: title, subtitle, byline, **Author's note** (AI-assistance disclosure, links to this plan).
+2. **The video, before any other post content.**
+3. Body: What makes a good map? · 1. Prepare satellite data in Python · 2. Choose what to show and how to color it · 3. Give the map a clear title and legend · 4. Map change over time · 5. Make the map interactive.
+4. Closing note with "what comes next" and reference links.
+
+## Video
+
+Narrated walkthrough, ~1.5 minutes, 1920x1080: cover, workflow overview, one slide per step with the
+code and figure, closing slide pointing to VVN Insights and the VVN Dashboard. The page ships the
+**original recording** (`assets/videos/` is a copy of `references/reference/`).
+
+`scripts/make_workflow_walkthrough.py` can re-cut it with a spoken, highlighted walkthrough of the
+workflow slide; that version was tried and set aside, so the script is not part of the current build.
+
+## Build
+
+```
+python scripts/build_tutorial_html.py         # page   -> make_interactive_maps.html, maps/screenshots -> assets/
+```
+
+`make_workflow_walkthrough.py` needs `imageio-ffmpeg numpy pillow` and macOS `say`;
+`build_tutorial_html.py` is standard library only. Both read `references/reference/` and never modify it.
+
+## Data
+
+`virginia_land_cover_area_by_year.csv` (acres per land-cover group, 9 years) and `virginia_new_development_by_intensity.csv` (cumulative newly developed acres by intensity class). Both were embedded as JSON in the combined source page; `build_tutorial_html.py` writes them out as CSV.
+
+## Checks before publishing
+
+- Video plays in Chrome with sound; the new walkthrough lines land between "Let's use Virginia land
+  cover" and the first step slide.
+- Page: video appears first; Author's note opens; copy buttons work; workflow buttons update their text;
+  links to Part 1 (`../01_access_satellite_data/`) resolve.
+- Code in the page matches the code shown in the video (see MEMORY_LOG for known differences).
+
+## Site registration (when it goes on the VVN site)
+
+Add an entry to `vvn/client/src/pages/tutoring/articles.js` and copy this folder's `make_interactive_maps.html`
+and `assets/` to `static/resource/tutoring/articles/` (the page refers to `assets/` by relative
+path). Part links point at `../01_access_satellite_data/...` here; on the site both pages sit side by side,
+so change them to the sibling file name. Bump `date`/`rev` so browsers drop the cached copy.
