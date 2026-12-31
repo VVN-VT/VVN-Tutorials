@@ -30,7 +30,7 @@ Every map example carries the line "Source: USGS Annual NLCD. Original resolutio
 
 ## 4. Video
 
-Narrated, about 1.5 minutes, 1920x1080: cover, workflow overview, one slide per step with the code and figure, and a closing slide. The page plays `assets/videos/` with captions from `assets/captions/` (WebVTT, on by default).
+Narrated, about 1 to 1.5 minutes, 1920x1080: cover, workflow overview, one slide per step with the code and figure, and a closing slide. The page plays `assets/videos/` with captions from `assets/captions/` (WebVTT, on by default).
 
 ## 5. Notebook
 
